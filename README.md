@@ -1,29 +1,8 @@
-# Descrición
+# Cambios en AR Basic Face Filter
 
-Emprega este arquivo para describir os cambios do teu proxecto.
+## Escena *AR Basic Face Filter*
 
-Utiliza o formato en markdown coas marcas básicas que aparecen no seguinte exemplo:
-
-# Título principal
-## Subtítulo
-
-Texto normal con **negriña** e *cursiva*.
-
-- Lista 1
-- Lista 2
-
-[Ligazón](https://exemplo.com)
-
-
-```csharp
-using UnityEngine;
-
-public class OlaMundo : MonoBehaviour
-{
-    void Start()
-    {
-        Debug.Log("Ola, mundo desde C#!");
-    }
-}
-
-```
+- Guardé todos los assets creados en Assets\NewARFace
+    - Hice una textura, *FireTexture*, para crear un nuevo material, *NewFireEffect*, que utilizar en el nuevo sistema de partículas simple *NewFireParticles* 
+    - Creé un nuevo material para el rostro, a partir de un duplicado del material ya existente al que le cambié el BaseMap por una de las texturas faciales de la carpeta Assets\_ARBasicFaceFilter\Textures.
+    - A partir de un duplicado de la *AR default Face*, al que le sustituí los objetos de adorno que tenía por otros de la carpeta Assets\_ARBasicFaceFilter\Prefabs y añadí el nuevo efectos de partículas, cree un nuevo filtro facial para AR.

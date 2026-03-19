@@ -1001,7 +1001,7 @@ MonoBehaviour:
   <trackablesChanged>k__BackingField:
     m_PersistentCalls:
       m_Calls: []
-  m_FacePrefab: {fileID: 8566899653030504666, guid: 8c7475619eac7d148bc2926f232b8a21,
+  m_FacePrefab: {fileID: 8566899653030504666, guid: e475dfb8712d7d74a94bcf66b48a850d,
     type: 3}
   m_MaximumFaceCount: 1
 --- !u!1660057539 &9223372036854775807
